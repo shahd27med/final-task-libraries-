@@ -1,0 +1,16 @@
+body{
+    font-family: "Libertinus Sans", sans-serif;
+}
+
+ /* Intro settings  */
+ #intro-example {
+    height: 400px;
+}
+
+/* Height for devices larger than 992px */
+@media (min-width: 992px) {
+#intro-example {
+    height: 600px;
+  }
+}
+    
